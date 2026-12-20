@@ -5,8 +5,8 @@ from pathlib import Path
 
 
 ENTRY = (
-    "OopsShift writes funny late-to-work excuses. Tap to copy: "
-    '"My robot vacuum ate my shoelace. I\'m on my third lap of the kitchen." '
+    "OopsShift writes funny 'I'm late' texts for your boss. Pick a tone. Copy: "
+    '"My belt loop caught the door. My house made a counteroffer." '
     "Download OopsShift."
 )
 
